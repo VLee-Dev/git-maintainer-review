@@ -1,0 +1,9 @@
+{
+  "name": "git-maintainer-review",
+  "version": "1.0.0",
+  "description": "GitHub PR Review Practice",
+  "scripts": {
+    "lint": "node --check userService.js && node --check userService.test.js",
+    "test": "node --test"
+  }
+}
